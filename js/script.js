@@ -1,9 +1,9 @@
 // Source: Generated with assistance from Gemini AI, customized by Ssegirinya Gilbert Kintu (2026-B291-24307)
 
-// ==========================================================
+
 // INTERACTIVE FEATURE 1: Order & Free Delivery Calculator
 // Found on: menu.html
-// ==========================================================
+
 
 // 1. Select the button from the HTML page
 const calculateBtn = document.getElementById("calculate-btn");
