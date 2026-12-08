@@ -1,0 +1,76 @@
+<!-- Source: Generated with assistance from Gemini AI, customized by Ssegirinya Gilbert Kintu (2026-B291-24307) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order &amp; Contact | Nkozi Fresh Bakery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="c:\Users\HP\OneDrive\Desktop\Nkozi Fresh\me logo.webp" href="me logo.webp">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Nkozi <span>Fresh</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="about.html">Why Us</a></li>
+          <li><a href="contact.html" class="active">Order &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <h1>Place an Order or Send a Message</h1>
+
+    <!-- INTERACTIVE FEATURE 2: Next Fresh Batch Checker -->
+    <section class="interactive-box">
+      <h2>Check When the Next Warm Batch Leaves the Oven</h2>
+      <p>Click below to check our current oven status based on the time of day:</p>
+      <button type="button" id="batch-btn" class="btn btn-secondary">Check Live Oven Status</button>
+      <div id="batch-result" class="result-banner" aria-live="polite"></div>
+    </section>
+
+    <div class="contact-grid">
+      <!-- Real working form using Formspree (Requirement 8: Message must actually arrive) -->
+      <section class="card">
+        <h2>Direct Message / Custom Order</h2>
+        <!-- Replace YOUR_FORMSPREE_ID with your free Formspree endpoint -->
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="contact-form">
+          <label for="name">Your Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="e.g., Jane Namukasa">
+
+          <label for="email">Your Email or Phone Number</label>
+          <input type="text" id="email" name="contact" required placeholder="e.g., 0770 000 000">
+
+          <label for="message">Your Order or Inquiry</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us what you need and your hostel/location..."></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message to Bakery</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Visit or Call Us</h2>
+        <p><strong>Location:</strong> Opposite Main Gate Road, Nkozi Trading Centre, Mpigi District.</p>
+        <p><strong>Phone / WhatsApp:</strong> +256 700 123 456</p>
+        <p><strong>Email:</strong> orders@nkozifreshbakery.ug</p>
+        <p><strong>Hours:</strong> Monday – Sunday, 6:30 AM – 9:00 PM</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Nkozi Fresh Bakery &amp; Café. Open Daily: 6:30 AM – 9:00 PM.</p>
+      <p class="student-credit">Developed by: <strong>Ssegirinya Gilbert Kintu</strong> | Reg No: <strong>2026-B291-24307</strong> | Web Design Agency: <strong>Kintu Digital Studio</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

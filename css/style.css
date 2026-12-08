@@ -1,0 +1,421 @@
+/* Source: Generated with assistance from Gemini AI, customized by Ssegirinya Gilbert Kintu (2026-B291-24307) */
+
+/* 1. Cafe Mood Board Colour Palette & Typography Variables */
+:root {
+  --primary-brown: saddlebrown;     /* Closest to deep espresso (#3b2314) */
+  --primary-brown-dark: maroon;     /* Closest to dark roast (#24140b) */
+  --accent-gold: peru;              /* Closest to warm caramel/crema (#c47d3b) */
+  --cream-bg: floralwhite;          /* Closest to steamed oat/cream (#faf5ee) */
+  --surface-warm: linen;            /* Closest to warm latte/kraft (#efe4d4) */
+  --white: white;
+  --text-dark: black;               /* Closest to charcoal espresso (#1f140d) */
+  --text-muted: dimgray;            /* Closest to muted mocha (#5e493a) */
+  --success-green: forestgreen;     /* Closest to matcha/in-stock green (#2e6f40) */
+}
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Reset & Box Model */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* 3. Navigation Bar (Flexbox) */
+.site-header {
+  background-color: var(--primary-brown);
+  color: var(--white);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(31, 20, 13, 0.15);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.4px;
+}
+
+.logo span {
+  color: var(--accent-gold);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: var(--accent-gold);
+  color: var(--text-dark);
+}
+
+/* 4. Hero Section & Signature Cafe Stamp */
+.hero {
+  background: linear-gradient(135deg, var(--surface-warm) 0%, #e6d3ba 100%);
+  padding: 3.5rem 0;
+  border-bottom: 3px solid var(--accent-gold);
+}
+
+.hero-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 500px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--primary-brown);
+  color: var(--white);
+  padding: 0.3rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  letter-spacing: 0.4px;
+  margin-bottom: 1rem;
+}
+
+.hero-text h1 {
+  font-family: var(--font-heading);
+  font-size: 2.35rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--primary-brown);
+}
+
+.hero-text p {
+  color: var(--text-muted);
+}
+
+.hero-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Signature Visual: Custom CSS Cafe Roast Stamp */
+.signature-visual {
+  flex: 0 0 240px;
+  margin: 0 auto;
+}
+
+.seal-outer {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(59, 35, 20, 0.22);
+  border: 4px dashed var(--primary-brown);
+  transform: rotate(-5deg);
+}
+
+.seal-inner {
+  width: 196px;
+  height: 196px;
+  border-radius: 50%;
+  background: var(--primary-brown);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.seal-inner strong {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  color: var(--accent-gold);
+  line-height: 1.1;
+}
+
+.seal-top,
+.seal-bottom {
+  font-size: 0.72rem;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin: 0.3rem 0;
+  color: var(--surface-warm);
+}
+
+/* 5. Buttons, Cards & Cafe Menu Sections */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s, color 0.2s, transform 0.15s;
+}
+
+.btn-primary {
+  background-color: var(--primary-brown);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-brown-dark);
+}
+
+.btn-secondary {
+  background-color: var(--white);
+  color: var(--primary-brown);
+  border: 2px solid var(--primary-brown);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-warm);
+}
+
+.features,
+.page-content {
+  padding: 3rem 0;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  color: var(--primary-brown);
+  margin-bottom: 1rem;
+}
+
+.card-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 1.5rem;
+  flex: 1 1 280px;
+  box-shadow: 0 4px 12px rgba(31, 20, 13, 0.06);
+  border-top: 4px solid var(--accent-gold);
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  background-color: var(--surface-warm);
+  margin-bottom: 1rem;
+}
+
+/* Optional cafe tag pill for Hot / Iced / Pour-Over / House Blend */
+.drink-tag {
+  align-self: flex-start;
+  background-color: var(--surface-warm);
+  color: var(--primary-brown);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--primary-brown);
+  font-size: 1.15rem;
+  margin: 0.4rem 0;
+}
+
+.card p {
+  color: var(--text-muted);
+}
+
+/* 6. Interactive Order / Brew Calculator & Forms */
+.interactive-box {
+  background-color: var(--surface-warm);
+  border: 2px solid var(--accent-gold);
+  border-radius: 12px;
+  padding: 1.8rem;
+  margin: 2.5rem 0;
+}
+
+.calc-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 1.2rem 0;
+}
+
+.calc-grid label {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+input,
+select,
+textarea {
+  padding: 0.65rem;
+  margin-top: 0.4rem;
+  border: 1px solid #c9a679;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  width: 100%;
+  color: var(--text-dark);
+  background-color: var(--white);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-gold);
+  border-color: var(--primary-brown);
+}
+
+.result-banner {
+  margin-top: 1.2rem;
+  padding: 1rem;
+  background-color: var(--white);
+  border-left: 5px solid var(--primary-brown);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* 7. Comparison Table & Contact Grid */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 1.5rem;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 1rem;
+ .comparison-table th,
+.comparison-table td {
+  padding: 1rem;
+  border: 1px solid wheat; /* or burlywood */
+  text-align: left;
+}
+  text-align: left;
+}
+
+.comparison-table th {
+  background-color: var(--primary-brown);
+  color: var(--white);
+}
+
+.highlight {
+  color: var(--success-green);
+  font-weight: bold;
+}
+
+.contact-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.contact-form button {
+  margin-top: 1.2rem;
+}
+
+/* 8. Footer */
+.site-footer {
+  background-color: var(--primary-brown);
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.student-credit {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--surface-warm);
+}
+
+/* 9. Mobile Phone Adjustments */
+@media (max-width: 600px) {
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
